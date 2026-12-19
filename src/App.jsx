@@ -10,6 +10,7 @@ function App() {
   return (
     <>
     <h1>Pratiksha</h1>
+    <p>welcome</p>
      </>
   )
 }
